@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="EncodableAsset" id="{e4523fcc-5ee8-40d2-ac40-2f5ab3f2d3a5}">
+		<property name="assetPath">
+			<value>challenge4/</value>
+		</property>
+		<relationship name="masterAssetFolder">
+			<destination>{1f45efbf-9343-4624-b9ba-477e4055c963}</destination>
+		</relationship>
+	</object>
+</objects>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="ParameterPreset" id="{9bf3ac8b-7ed0-488b-b8bb-7254f05734b2}">
+		<property name="name">
+			<value>ammo</value>
+		</property>
+		<relationship name="folder">
+			<destination>{79c9b96c-e059-4af2-958f-e735a5ff3649}</destination>
+		</relationship>
+		<relationship name="parameter">
+			<destination>{ed380829-ff9e-4c57-9af8-f01606f6943a}</destination>
+		</relationship>
+	</object>
+	<object class="GameParameter" id="{ed380829-ff9e-4c57-9af8-f01606f6943a}">
+		<property name="maximum">
+			<value>60</value>
+		</property>
+		<property name="initialValue">
+			<value>60</value>
+		</property>
+	</object>
+</objects>

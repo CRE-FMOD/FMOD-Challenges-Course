@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="ParameterPreset" id="{b31713a4-a093-48ac-baae-17164e06fc4d}">
+		<property name="name">
+			<value>holdingTrigger</value>
+		</property>
+		<relationship name="folder">
+			<destination>{79c9b96c-e059-4af2-958f-e735a5ff3649}</destination>
+		</relationship>
+		<relationship name="parameter">
+			<destination>{7b6daedf-00f2-4dbf-9739-acd14f44cf2d}</destination>
+		</relationship>
+	</object>
+	<object class="GameParameter" id="{7b6daedf-00f2-4dbf-9739-acd14f44cf2d}">
+		<property name="parameterType">
+			<value>2</value>
+		</property>
+		<property name="maximum">
+			<value>2</value>
+		</property>
+		<property name="enumerationLabels">
+			<value>shooting</value>
+			<value>stop</value>
+		</property>
+		<property name="initialValue">
+			<value>0</value>
+		</property>
+	</object>
+</objects>

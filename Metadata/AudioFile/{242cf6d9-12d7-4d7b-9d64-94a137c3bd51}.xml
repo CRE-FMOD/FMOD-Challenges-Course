@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="AudioFile" id="{242cf6d9-12d7-4d7b-9d64-94a137c3bd51}">
+		<property name="assetPath">
+			<value>challenge4/gunBlast.wav</value>
+		</property>
+		<property name="frequencyInKHz">
+			<value>44.0999985</value>
+		</property>
+		<property name="channelCount">
+			<value>2</value>
+		</property>
+		<property name="length">
+			<value>1.3077777777777777</value>
+		</property>
+		<relationship name="masterAssetFolder">
+			<destination>{1f45efbf-9343-4624-b9ba-477e4055c963}</destination>
+		</relationship>
+	</object>
+</objects>

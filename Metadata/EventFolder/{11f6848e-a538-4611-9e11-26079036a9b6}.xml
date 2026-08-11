@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="EventFolder" id="{11f6848e-a538-4611-9e11-26079036a9b6}">
+		<property name="name">
+			<value>Caio_Challenges</value>
+		</property>
+		<relationship name="folder">
+			<destination>{873bcd3f-1360-434d-8124-8e21f53a1a73}</destination>
+		</relationship>
+	</object>
+</objects>

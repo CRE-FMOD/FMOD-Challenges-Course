@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="AudioFile" id="{044341b7-92b6-4bcf-9457-3026a58fe68a}">
+		<property name="assetPath">
+			<value>challenge4/shellDrop4.wav</value>
+		</property>
+		<property name="frequencyInKHz">
+			<value>44.0999985</value>
+		</property>
+		<property name="channelCount">
+			<value>2</value>
+		</property>
+		<property name="length">
+			<value>3.7817687074829931</value>
+		</property>
+		<relationship name="masterAssetFolder">
+			<destination>{1f45efbf-9343-4624-b9ba-477e4055c963}</destination>
+		</relationship>
+	</object>
+</objects>

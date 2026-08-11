@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="ParameterPreset" id="{8f341edc-6054-453b-aece-9e1a5e1c9839}">
+		<property name="name">
+			<value>dayTime</value>
+		</property>
+		<relationship name="folder">
+			<destination>{79c9b96c-e059-4af2-958f-e735a5ff3649}</destination>
+		</relationship>
+		<relationship name="parameter">
+			<destination>{a3b59e9e-616b-465e-9eb2-07205556c7ce}</destination>
+		</relationship>
+	</object>
+	<object class="GameParameter" id="{a3b59e9e-616b-465e-9eb2-07205556c7ce}">
+		<property name="initialValue">
+			<value>0</value>
+		</property>
+	</object>
+</objects>
